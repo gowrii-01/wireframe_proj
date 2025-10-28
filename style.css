@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d6f5f5;
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #fdfdfb;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  background-color: #1583e6;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 30px;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  width: 960px;
+  height: 450px;
+  background-image: url('images_1/finalhero.jpg');
+  margin: 40px auto;
+  display: flex;
+}
+
+.hero h2 {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-size: 18px;
+}
+
+/* DESTINATIONS */
+.destinations {
+  width: 960px;
+  margin: 0 auto 50px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.destination {
+  width: 300px;
+  height: 375px;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  position: relative;
+}
+
+.destination span {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+/* FEATURED SECTION */
+.featured {
+  width: 960px;
+  margin: 0 auto 60px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.featured-image {
+  width: 480px;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  position: relative;
+}
+
+.featured-image span {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.featured-text {
+  width: 450px;
+}
+
+.featured-text h3 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.featured-text p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.featured-text button {
+  padding: 10px 18px;
+  border: 1px solid #333;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.featured-text button:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* FOOTER */
+.footer {
+  width: 100%;
+  background-color: #487d7b;
+  color: #fff;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 14px;
+}
